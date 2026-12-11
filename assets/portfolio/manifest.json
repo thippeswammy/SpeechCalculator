@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "repo": "SpeechCalculator",
+  "updatedAt": "2026-12-11T18:20:06Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "speech_calculator_demo.mp4",
+      "poster": "speech_calculator_demo.poster.webp",
+      "title": "Voice Expression Parsing & Calculation Demo",
+      "width": 240,
+      "height": 426,
+      "duration": 4.27,
+      "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "calculator_ui_01.webp",
+      "title": "Calculator Interface & Expression Evaluator",
+      "width": 1080,
+      "height": 2197,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "calculator_ui_02.webp",
+      "title": "Spoken Math Input & Result Display",
+      "width": 526,
+      "height": 296,
+      "fit": "contain"
+    }
+  ]
+}
